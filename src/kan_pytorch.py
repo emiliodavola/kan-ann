@@ -6,7 +6,13 @@ app = marimo.App(width="medium")
 
 @app.cell(hide_code=True)
 def _(mo):
-    mo.md(r"""[Link notebook de Humai](https://colab.research.google.com/drive/1zgKiPOLPu0vaW3p_xBxQWzIjLLkq6Ayf?usp=sharing)""")
+    mo.md(
+        r"""
+    [Link directo youtube de Humai]([https://colab.research.google.com/drive/1zgKiPOLPu0vaW3p_xBxQWzIjLLkq6Ayf?usp=sharing](https://youtu.be/hNTE7y5Usqg?t=309))
+
+    [Link notebook de Humai](https://colab.research.google.com/drive/1zgKiPOLPu0vaW3p_xBxQWzIjLLkq6Ayf?usp=sharing)
+    """
+    )
     return
 
 
@@ -246,7 +252,7 @@ def _(KANModel, device, nn, torch):
 @app.cell
 def _(X_train_tensor, criterion, model, optimizer, y_train_tensor):
     # Entrenamos la red neuronal
-    num_epochs = 100
+    num_epochs = 110
     for epoch in range(num_epochs):
         model.train()
         optimizer.zero_grad()

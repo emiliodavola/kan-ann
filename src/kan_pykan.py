@@ -6,7 +6,13 @@ app = marimo.App(width="medium")
 
 @app.cell(hide_code=True)
 def _(mo):
-    mo.md(r"""[Link notebook de Humai](https://colab.research.google.com/drive/1zgKiPOLPu0vaW3p_xBxQWzIjLLkq6Ayf?usp=sharing)""")
+    mo.md(
+        r"""
+    [Link directo youtube de Humai]([https://colab.research.google.com/drive/1zgKiPOLPu0vaW3p_xBxQWzIjLLkq6Ayf?usp=sharing](https://youtu.be/hNTE7y5Usqg?t=309))
+
+    [Link notebook de Humai](https://colab.research.google.com/drive/1zgKiPOLPu0vaW3p_xBxQWzIjLLkq6Ayf?usp=sharing)
+    """
+    )
     return
 
 
