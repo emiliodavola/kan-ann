@@ -33,10 +33,10 @@ uv run ruff format src/
 
 ## Original References
 
-Estos notebooks están basados en el material de **Humai**:
+These notebooks are based on material by **Humai**:
 
-- 📺 [Video explicativo en YouTube](https://youtu.be/hNTE7y5Usqg?t=309)
-- 📓 [Notebook original en Google Colab](https://colab.research.google.com/drive/1zgKiPOLPu0vaW3p_xBxQWzIjLLkq6Ayf?usp=sharing)
+- 📺 [Explanatory video on YouTube](https://youtu.be/hNTE7y5Usqg?t=309)
+- 📓 [Original notebook on Google Colab](https://colab.research.google.com/drive/1zgKiPOLPu0vaW3p_xBxQWzIjLLkq6Ayf?usp=sharing)
 
 ## Notes
 
