@@ -1,0 +1,34 @@
+project: kan-ann
+stack:
+  language: Python 3.12
+  framework: PyTorch 2.x (CUDA 12.4)
+  notebook: Marimo
+  build_tool: uv
+  package_manager: uv sync / uv lock
+  key_libraries:
+    - torch, torchvision, torchaudio
+    - numpy, pandas, scipy, scikit-learn
+    - matplotlib, altair
+    - pykan
+    - marimo, httpx
+    - polars, pyarrow
+  linting: ruff
+test_runner: pytest
+test_command: uv run pytest
+strict_tdd: false
+pre_commit:
+  - ruff (lint + format)
+  - trailing-whitespace
+  - end-of-file-fixer
+  - check-yaml + check-json + check-toml
+  - check-merge-conflict
+  - detect-private-key
+  - mypy (type checking)
+conventions:
+  - Marimo notebooks as primary development environment
+  - Source files in src/
+  - Formal package: src/kan_ann/ (import kan_ann)
+  - No tests directory yet (ML exploration project)
+  - All commands via uv run
+  - "Conventional commits: feat, fix, chore, style, docs, ci"
+  - Branch -> PR -> merge cycle; no direct commits to main or dev

@@ -1,30 +1,29 @@
 import marimo
 
-__generated_with = "0.13.6"
+__generated_with = "0.23.15"
 app = marimo.App(width="medium")
 
 
 @app.cell(hide_code=True)
 def _(mo):
-    mo.md(
-        r"""
+    mo.md(r"""
     [Link directo youtube de Humai]([https://colab.research.google.com/drive/1zgKiPOLPu0vaW3p_xBxQWzIjLLkq6Ayf?usp=sharing](https://youtu.be/hNTE7y5Usqg?t=309))
 
     [Link notebook de Humai](https://colab.research.google.com/drive/1zgKiPOLPu0vaW3p_xBxQWzIjLLkq6Ayf?usp=sharing)
-    """
-    )
-    return
+    """)
 
 
 @app.cell
 def _():
-    import torch
-    import marimo as mo
-    import matplotlib.pyplot as plt
     import os
 
-    from kan import create_dataset, KAN
-    return KAN, create_dataset, mo, os, plt, torch
+    import marimo as mo
+    import matplotlib.pyplot as plt
+    import pandas as pd
+    import torch
+    from kan import KAN, create_dataset
+
+    return KAN, create_dataset, mo, os, pd, plt, torch
 
 
 @app.cell
@@ -45,6 +44,7 @@ def _(os):
                 pass
 
         print(f"Todos los archivos en '{carpeta}' han sido eliminados.")
+
     return (borrar_archivos_en_carpeta,)
 
 
@@ -69,27 +69,23 @@ def _(data, model, plt):
     model(data["train_input"])
     model.plot()
     plt.show()
-    return
 
 
 @app.cell
-def _(data, model):
-    model.fit(data, steps=200)
-    return
+def _(data, model, pd):
+    pd.DataFrame(model.fit(data, steps=200))
 
 
 @app.cell
 def _(model, plt):
     model.plot()
     plt.show()
-    return
 
 
 @app.cell
 def _(borrar_archivos_en_carpeta):
     borrar_archivos_en_carpeta("./figures/")
     borrar_archivos_en_carpeta("./model/")
-    return
 
 
 if __name__ == "__main__":
