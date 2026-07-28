@@ -2,6 +2,13 @@
 
 Kolmogorov-Arnold Network experiments with PyTorch and pykan.
 
+## Original References
+
+These notebooks are based on material by **Humai**:
+
+- 📺 [Explanatory video on YouTube](https://youtu.be/hNTE7y5Usqg?t=309)
+- 📓 [Original notebook on Google Colab](https://colab.research.google.com/drive/1zgKiPOLPu0vaW3p_xBxQWzIjLLkq6Ayf?usp=sharing)
+
 ## Prerequisites
 
 - [uv](https://docs.astral.sh/uv/) >= 0.5
@@ -31,12 +38,6 @@ uv run ruff check src/
 uv run ruff format src/
 ```
 
-## Original References
-
-These notebooks are based on material by **Humai**:
-
-- 📺 [Explanatory video on YouTube](https://youtu.be/hNTE7y5Usqg?t=309)
-- 📓 [Original notebook on Google Colab](https://colab.research.google.com/drive/1zgKiPOLPu0vaW3p_xBxQWzIjLLkq6Ayf?usp=sharing)
 
 ## Notes
 
