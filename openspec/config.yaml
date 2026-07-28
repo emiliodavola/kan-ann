@@ -1,0 +1,22 @@
+project: kan-ann
+stack:
+  language: Python 3.9
+  framework: PyTorch 2.7.0 (CUDA 11.8)
+  notebook: Marimo 0.13.6
+  build_tool: conda (conda-forge)
+  key_libraries:
+    - torch, torchvision, torchaudio
+    - numpy, pandas, scipy, scikit-learn
+    - matplotlib, altair
+    - pykan 0.2.8
+    - openai, httpx
+  linting: ruff 0.11.8
+test_runner: pytest 8.3.5
+test_command: pytest
+test_pattern: test_*.py
+strict_tdd: false
+conventions:
+  - Marimo notebooks as primary development environment
+  - Source files in src/
+  - No established test convention (ML exploration project)
+  - Conda environment: kan-nn-pytorch

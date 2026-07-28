@@ -177,3 +177,6 @@ cython_debug/
 figures/
 model/
 **/__marimo__/
+
+# .atl
+.atl/
