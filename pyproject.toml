@@ -20,8 +20,8 @@ dependencies = [
     "pykan>=0.2.8,<0.3",
     "scikit-learn>=1.6",
     "scipy>=1.13",
-    "torch>=2.6",
-    "torchaudio>=2.6",
+    "torch>=2.0",
+    "torchaudio>=2.0",
     "torchvision>=0.20",
     "tqdm>=4.67",
 ]
