@@ -31,6 +31,13 @@ uv run ruff check src/
 uv run ruff format src/
 ```
 
+## Original References
+
+Estos notebooks están basados en el material de **Humai**:
+
+- 📺 [Video explicativo en YouTube](https://youtu.be/hNTE7y5Usqg?t=309)
+- 📓 [Notebook original en Google Colab](https://colab.research.google.com/drive/1zgKiPOLPu0vaW3p_xBxQWzIjLLkq6Ayf?usp=sharing)
+
 ## Notes
 
 - Python 3.12
