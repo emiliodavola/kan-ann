@@ -3,40 +3,38 @@ name = "kan-ann"
 version = "0.1.0"
 description = "Kolmogorov-Arnold Networks — PyTorch experiments"
 readme = "README.md"
-requires-python = ">=3.12"
+requires-python = ">=3.12,<3.14"
 dependencies = [
-    "altair",
-    "httpx",
-    "jinja2",
-    "marimo",
-    "matplotlib",
-    "networkx",
-    "numpy",
-    "pandas",
-    "pillow",
-    "polars",
-    "pyarrow",
-    "pydantic",
+    "altair>=5",
+    "httpx>=0.28",
+    "jinja2>=3.1",
+    "marimo>=0.13",
+    "matplotlib>=3.9",
+    "networkx>=3.2",
+    "numpy>=1.26",
+    "pandas>=2.2",
+    "pillow>=11",
+    "polars>=1.29",
+    "pyarrow>=20",
+    "pydantic>=2.11",
     "pykan>=0.2.8,<0.3",
-    "python-lsp-server",
-    "scikit-learn",
-    "scipy",
-    "torch",
-    "torchaudio",
-    "torchvision",
-    "tqdm",
-    "websockets",
+    "scikit-learn>=1.6",
+    "scipy>=1.13",
+    "torch>=2.6",
+    "torchaudio>=2.6",
+    "torchvision>=0.20",
+    "tqdm>=4.67",
 ]
 
 [[tool.uv.index]]
-name = "pytorch"
-url = "https://download.pytorch.org/whl/cu121"
+name = "pytorch-cu124"
+url = "https://download.pytorch.org/whl/cu124"
 explicit = true
 
 [tool.uv.sources]
-torch = { index = "pytorch" }
-torchvision = { index = "pytorch" }
-torchaudio = { index = "pytorch" }
+torch = { index = "pytorch-cu124" }
+torchvision = { index = "pytorch-cu124" }
+torchaudio = { index = "pytorch-cu124" }
 
 [build-system]
 requires = ["setuptools>=75"]
@@ -64,5 +62,6 @@ dev = [
     "mypy",
     "pre-commit",
     "pytest",
+    "python-lsp-server",
     "ruff",
 ]

@@ -1,6 +1,6 @@
 # kan-ann
 
-Kolmogorov-Arnold Network experiments with PyTorch.
+Kolmogorov-Arnold Network experiments with PyTorch and pykan.
 
 ## Prerequisites
 

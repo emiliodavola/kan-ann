@@ -16,7 +16,7 @@ Both are [Marimo](https://marimo.io) notebooks (`.py` with `# %%` cells).
 | Package manager | [uv](https://docs.astral.sh/uv/) >= 0.5 |
 | ML framework | PyTorch 2.x (CUDA 12.4) |
 | Notebooks | Marimo 0.13+ |
-| Data | numpy, scipy, scikit-learn, pandas, polars, duckdb |
+| Data | numpy, scipy, scikit-learn, pandas, polars |
 | Viz | matplotlib, altair |
 | Linting | ruff |
 | Testing | pytest |
