@@ -31,4 +31,4 @@ conventions:
   - No tests directory yet (ML exploration project)
   - All commands via uv run
   - "Conventional commits: feat, fix, chore, style, docs, ci"
-  - Branch -> PR -> merge cycle; no direct commits to main or dev
+  - Branch -> PR -> merge cycle into main; no direct commits to main

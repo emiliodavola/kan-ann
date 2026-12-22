@@ -77,9 +77,10 @@ git commit --no-verify -m "..."
 ```
 
 ### Branch Strategy
-- **No commits to `main` or `dev` directly**
+- Single long-lived branch: `main`
+- **No commits to `main` directly**
 - Feature branches: `feature/<name>` or descriptive names like `migrate-uv`
-- All changes go through a branch → review → merge cycle
+- All changes go through a branch → review → merge cycle into `main`
 
 ### Coding Style
 - Ruff handles both linting and formatting (no black/isort/flake8)
